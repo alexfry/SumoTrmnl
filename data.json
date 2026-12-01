@@ -7,7 +7,7 @@
   "status": "complete",
   "next_basho_id": "202701",
   "next_basho_name": "Hatsu Basho",
-  "days_until_next": 40,
+  "days_until_next": 39,
   "division": "Makuuchi",
   "standings": [
     {
@@ -714,5 +714,5 @@
     "Wakamotoharu"
   ],
   "leader_wins": 13,
-  "last_updated": "2026-12-01 23:12 JST"
+  "last_updated": "2026-12-02 00:12 JST"
 }
